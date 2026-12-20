@@ -1,0 +1,14 @@
+Resume Matcher
+Copyright 2026 Ram Vishwakarma (StrangerLooter)
+
+This repository is a derived and customized version of srbhr/Resume-Matcher
+(https://github.com/srbhr/Resume-Matcher), licensed under the Apache License,
+Version 2.0 (see LICENSE).
+
+Modified by Ram Vishwakarma (https://github.com/StrangerLooter/Resume-Matcher).
+
+Third-party attributions:
+- Deedy-Resume template (Apache License 2.0) by Debarghya Das — preserved in
+  apps/frontend/components/resume/resume-deedy.tsx and
+  apps/frontend/components/resume/styles/deedy.module.css.
+- jezweb cover-letter prompt notes — preserved in apps/backend/CLAUDE.md.
